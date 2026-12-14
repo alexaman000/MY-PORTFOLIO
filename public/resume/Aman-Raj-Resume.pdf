@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1718 >>
+stream
+BT
+/F1 10 Tf
+50 755 Td
+14 TL
+(AMAN RAJ) Tj
+T* (Birla Institute of Technology, Mesra \\(BIT Mesra\\)) Tj
+T* (Integrated Mathematics and Computing \\(IMSC\\) | 2nd Year | Overall CGPA: 8.1) Tj
+T* (Email: alexaman000r@gmail.com | GitHub: github.com/alexaman000) Tj
+T* (LinkedIn: linkedin.com/in/aman-raj-51468b383) Tj
+T* ( ) Tj
+T* (PROFILE) Tj
+T* (Software Developer | Backend Developer | AI Automation Engineer | Full-Stack Developer) Tj
+T* (Founder of WebbyBuilder \\(https://webbybuilder.online\\)) Tj
+T* ( ) Tj
+T* (EXPERIENCE & INITIATIVES) Tj
+T* (- Founder, WebbyBuilder \\(https://webbybuilder.online\\) - B-Plan Funded Initiative) Tj
+T* (- AI Automation / Software Development work associated with Eko) Tj
+T* ( ) Tj
+T* (SELECTED PROJECTS) Tj
+T* (- Eko Document Verification: Node.js, TypeScript, SQLite, REST APIs) Tj
+T* (- WebbyBuilder: Website development initiative \\(github.com/alexaman000/webbybuilder\\)) Tj
+T* (- DukaanPilot AI: Python, Streamlit, Groq API, AI Agents \\(github.com/alexaman000/dukanpilot\\)) Tj
+T* (- AI Voice Calling Agent: Exotel, Sarvam AI, Voice APIs, LLM Integration) Tj
+T* ( ) Tj
+T* (TECHNICAL SKILLS) Tj
+T* (Languages: C, C++, JavaScript, TypeScript, SQL) Tj
+T* (Frontend: React, Next.js | Backend: Node.js, Express.js, NestJS, REST APIs) Tj
+T* (Databases: PostgreSQL, MongoDB, Redis) Tj
+T* (AI & Automation: n8n, RAG, AI Agents, API Integrations, Workflow Automation) Tj
+T* (Tools: Git, GitHub, Docker, Postman, AWS EC2, Vercel, Render, Supabase, Firebase) Tj
+T* ( ) Tj
+T* (ACHIEVEMENTS) Tj
+T* (- Smart India Hackathon \\(SIH\\) Qualification) Tj
+T* (- EEE ADS Hackathon Winner) Tj
+T* (- BIT NISCAAN Qualification) Tj
+T* (- B-Plan Participation & WebbyBuilder B-Plan Funding) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002011 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2081
+%%EOF
